@@ -4,7 +4,7 @@ A clean, minimal, and responsive personal portfolio website built with pure **HT
 
 ---
 
-## 🌐 Live Demo
+##  Live Demo
 
 Live Demo: https://codeheaveportfolio.netlify.app/
 
@@ -12,7 +12,7 @@ Live Demo: https://codeheaveportfolio.onrender.com
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Responsive Design** — Works seamlessly on desktop, tablet, and mobile
 - **Smooth Scroll Navigation** — Active nav link highlights based on current section
@@ -23,7 +23,7 @@ Live Demo: https://codeheaveportfolio.onrender.com
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 portfolio/
@@ -37,7 +37,7 @@ portfolio/
 
 ---
 
-## 🛠️ Built With
+##  Built With
 
 | Technology | Purpose |
 |---|---|
@@ -49,7 +49,7 @@ portfolio/
 
 ---
 
-## 📬 Contact Form Setup (EmailJS)
+##  Contact Form Setup (EmailJS)
 
 The contact form uses EmailJS to send messages directly to your inbox without a backend.
 
@@ -65,7 +65,7 @@ emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", { ... });
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 No build tools or dependencies needed. Just open the file:
 
@@ -81,7 +81,7 @@ Or simply drag and drop `index.html` into your browser.
 
 ---
 
-## 📌 Sections
+##  Sections
 
 | # | Section | Description |
 |---|---|---|
@@ -93,15 +93,15 @@ Or simply drag and drop `index.html` into your browser.
 
 ---
 
-## 🔗 Connect
+##  Connect
 
-- 📧 Email: [ibishtmayank@gmail.com](mailto:ibishtmayank@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/mayank-bisht-405a30376](https://www.linkedin.com/in/mayank-bisht-405a30376/)
-- 🐙 GitHub: [github.com/Maynkbisht](https://github.com/Maynkbisht)
+-  Email: [ibishtmayank@gmail.com](mailto:ibishtmayank@gmail.com)
+-  LinkedIn: [linkedin.com/in/mayank-bisht-405a30376](https://www.linkedin.com/in/mayank-bisht-405a30376/)
+-  GitHub: [github.com/Maynkbisht](https://github.com/Maynkbisht)
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
