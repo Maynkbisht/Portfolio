@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-A clean, minimal, and responsive personal portfolio website built with pure **HTML, CSS, and JavaScript**. Designed to showcase my projects, skills, and experience as an aspiring Software Developer.
+A clean, minimal, and responsive personal portfolio website built with pure **HTML, CSS. Designed to showcase my projects, skills, and experience as an aspiring Software Developer.
 
 ---
 
